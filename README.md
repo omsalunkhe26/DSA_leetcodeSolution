@@ -133,6 +133,7 @@
 | [0268-missing-number](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -144,6 +145,7 @@
 | [0168-excel-sheet-column-title](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0258-add-digits](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0268-missing-number/) | Easy |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 | [2235-add-two-integers](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2235-add-two-integers/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 ## Divide and Conquer
@@ -195,6 +197,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -239,4 +242,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0069-sqrtx/) | Easy |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
