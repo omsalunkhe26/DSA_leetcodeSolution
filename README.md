@@ -38,6 +38,7 @@
 | [1929-concatenation-of-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1929-concatenation-of-array/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -202,6 +203,7 @@
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [2256-minimum-average-difference](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
