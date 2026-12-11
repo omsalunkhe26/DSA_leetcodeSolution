@@ -60,6 +60,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -175,6 +176,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
