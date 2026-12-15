@@ -36,6 +36,7 @@
 | [0645-set-mismatch](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0645-set-mismatch/) | Easy |
 | [1470-shuffle-the-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1470-shuffle-the-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1929-concatenation-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2256-minimum-average-difference/) | Medium |
@@ -125,6 +126,7 @@
 | [0048-rotate-image](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -287,11 +289,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/omsalunkhe26/DSA_leetcodeSolution/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
